@@ -1,0 +1,299 @@
+# BRIGHT & BEAUTY SALON SPA — EXISTING WEBSITE UPDATE
+
+You are working on my existing Bright & Beauty Salon Spa website.
+
+IMPORTANT: This is an existing, deployed React + Vite website. Do not create a new project or rebuild the website from scratch. First inspect the complete existing project, understand its components, styling, assets, animations and functionality, and then carefully update it.
+
+Website: https://bright-beauty-salon-website.vercel.app/
+
+## 1. Main design requirement
+
+Preserve the existing website's visual identity.
+
+- Maintain the existing colour palette, typography, layout and overall branding.
+- Keep the same premium, elegant salon aesthetic.
+- Maintain the existing circular/round image frames used in the service section.
+- Use consistent rounded corners, soft gold accents and attractive drop shadows.
+- Make all new sections visually blend with the existing website.
+- Do not introduce unrelated colours or a completely different design system.
+- Keep the website clean, premium and professional.
+
+## 2. Shop photograph — top section
+
+I will attach the actual shop photograph separately.
+
+Place this photograph prominently near the top of the website, preferably after the hero section or in a visually suitable position.
+
+Design requirements:
+- Attractive image frame with rounded corners.
+- Soft, elegant drop shadow.
+- Premium presentation.
+- Smooth entrance animation.
+- Proper image cropping without cutting off important shop details.
+- Responsive image sizing for mobile and desktop.
+- Add a subtle border or gold accent if it matches the existing design.
+
+Do not replace the real shop photograph with a stock image.
+
+## 3. Update the services section
+
+Keep all existing services and add the following new services.
+
+### Existing services
+
+- Haircut
+- Shaving & Beard
+- Child Cut
+- Hair Coloring
+- Curly Hair
+
+### Beauty & Skincare
+
+- Detan
+- Facial
+- Wrinkle Removal
+- Acne Facial
+
+### Hair Treatments
+
+- Hair Straightening
+- Hair Smoothing
+- Head Steam
+- Dandruff Removal
+
+### Other Services
+
+- Bridal Makeup
+- Nose and Ear Piercing (Using a Piercing Gun)
+
+### Service image requirements
+
+I will attach individual service photographs separately.
+
+Use the correct photograph for its matching service. Do not mix up images.
+
+Every service must have:
+- Its own individual photograph.
+- A circular or round image frame matching the existing website's service cards.
+- Consistent image dimensions and aspect ratios.
+- Appropriate object-fit: cover.
+- A beautiful, subtle drop shadow.
+- Smooth hover effects.
+- Elegant service title below or within the card.
+- Consistent spacing and alignment.
+
+Keep the existing service-card design language. If there are many services, organise them into the three categories above with clear headings.
+
+Do not use one large collage as a service image. Each image must be an individual asset.
+
+If an image for a service is missing, do not use an unrelated photograph. Use a graceful placeholder and tell me which image is missing.
+
+## 4. Certificates section
+
+I will attach the client's certificate photographs separately.
+
+Certificates to display:
+
+1. Central Certificate
+2. Trading Licence
+3. COVID-19 Health, Safety & Hygiene Certificate
+4. Fourth Certificate (will be provided separately)
+
+Place this section around the middle of the website, in a visually suitable position.
+
+Design:
+- Arrange certificate cards horizontally on desktop.
+- Use elegant frames with soft drop shadows.
+- Keep certificate images clear and readable.
+- Use consistent spacing and card dimensions.
+- Use a responsive horizontal carousel or grid on mobile.
+- Allow visitors to click a certificate to view a larger version.
+- Do not crop out important certificate information.
+
+IMPORTANT: Do not recreate, modify or invent any official certificate text, registration numbers, dates, photographs, signatures, seals or stamps. Display the actual supplied certificate images.
+
+## 5. Celebrity-related work photograph
+
+I will attach the photograph separately.
+
+Place it underneath the Testimonials section.
+
+Design:
+- Premium, attractive image frame.
+- Soft drop shadow.
+- Smooth reveal animation.
+- Proper responsive cropping.
+- A short caption only if I provide the verified details.
+
+Do not invent a celebrity identity, endorsement, partnership or promotional claim.
+
+## 6. Women's Care — Coming Soon
+
+Create an attractive Coming Soon section near the services area.
+
+Exact wording:
+
+BRIGHT & BEAUTY
+WOMEN'S CARE
+COMING SOON
+
+Design requirements:
+- Premium, elegant beauty-themed design.
+- Warm cream, gold and soft pink accents that complement the existing site.
+- Attractive visual illustration or decorative elements.
+- Rounded card with a soft drop shadow.
+- Smooth animation.
+- Responsive on mobile.
+
+This is only an announcement. Do not add Women's Care services to the appointment booking dropdown yet. Do not invent a launch date.
+
+## 7. Appointment form updates
+
+Update the existing appointment form to include all currently available services.
+
+The selectable services must include:
+
+- Haircut
+- Shaving & Beard
+- Child Cut
+- Hair Coloring
+- Curly Hair
+- Detan
+- Facial
+- Wrinkle Removal
+- Acne Facial
+- Hair Straightening
+- Hair Smoothing
+- Head Steam
+- Dandruff Removal
+- Bridal Makeup
+- Nose and Ear Piercing
+
+Preserve all existing form functionality:
+- Customer name
+- Phone number
+- Service selection
+- Appointment date
+- Appointment time
+- WhatsApp appointment message
+- Existing thank-you screen or illustration
+
+The WhatsApp button must continue to open WhatsApp with a correctly prefilled appointment message. The customer must manually tap Send.
+
+Do not break the current form validation or existing functionality.
+
+Women's Care services must not be added as bookable services because they are Coming Soon.
+
+## 8. Animations and interactions
+
+Make the website feel polished and lively without making it distracting.
+
+Use:
+- Smooth scroll animations.
+- Section reveal animations.
+- Subtle fade-in and slide-up effects.
+- Elegant hover transitions on service cards.
+- Soft image zoom on hover.
+- Smooth button transitions.
+- Consistent animation timing.
+- Respect reduced-motion accessibility preferences.
+
+Avoid excessive animation, flashing effects or heavy animation libraries.
+
+Keep scrolling smooth and performance fast.
+
+## 9. Mobile responsiveness
+
+This is extremely important.
+
+Test and optimise the entire website for:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Android mobile phones.
+- Small mobile screens.
+
+Requirements:
+- No horizontal overflow.
+- No overlapping text or images.
+- Service cards must fit properly.
+- Circular image frames must remain attractive.
+- Certificate cards must be readable and accessible.
+- Shop image must resize correctly.
+- Navigation must work properly on mobile.
+- Appointment form must be easy to use.
+- Buttons must have comfortable touch sizes.
+
+Do not simply shrink the desktop layout. Properly adapt the sections for mobile.
+
+## 10. Image organisation
+
+Use the images I attach to this task.
+
+Organise them neatly inside the existing project's public/assets folder or the project's current asset structure.
+
+Use meaningful filenames, for example:
+
+- bright-beauty-shop.jpg
+- certificate-central.jpg
+- certificate-covid.jpg
+- certificate-trading-licence.jpg
+- certificate-fourth.jpg
+- celebrity-work.jpg
+- service-detan.jpg
+- service-facial.jpg
+- service-wrinkle-removal.jpg
+- service-acne-facial.jpg
+- service-hair-straightening.jpg
+- service-hair-smoothing.jpg
+- service-head-steam.jpg
+- service-dandruff-removal.jpg
+- service-bridal-makeup.jpg
+- service-nose-ear-piercing.jpg
+
+Do not overwrite or delete existing images without checking whether they are being used elsewhere.
+
+If the supplied images have different names, map them correctly to their intended services.
+
+Do not use remote image URLs or random Google images when I have supplied the actual assets.
+
+## 11. Technical requirements
+
+- Continue using the existing React + Vite project.
+- Preserve the current package.json and installed dependencies.
+- Reuse existing components wherever possible.
+- Maintain the existing GitHub and Vercel deployment structure.
+- Do not introduce unnecessary dependencies.
+- Avoid breaking existing navigation, call buttons, WhatsApp buttons, testimonials or appointment functionality.
+- Write clean, reusable and maintainable code.
+- Check for missing image paths and console errors.
+
+## 12. Final testing
+
+After making the changes:
+
+1. Run npm.cmd run build.
+2. Fix all build errors.
+3. Check the complete website locally.
+4. Test all service images.
+5. Test certificate images and enlarged viewing.
+6. Test the shop image.
+7. Test all animations.
+8. Test the appointment form.
+9. Test the WhatsApp message.
+10. Test the mobile layout.
+11. Check that all original working features are preserved.
+
+Finally, give me a clear summary of:
+- Files modified.
+- Images added.
+- Sections updated.
+- Any images still missing.
+- Build and testing results.
+
+IMPORTANT FINAL INSTRUCTION:
+
+Do not purchase a domain, change hosting, disconnect Vercel, or deploy anything without my permission.
+
+Make all changes inside my existing project. Keep the current live website untouched until I review and approve the updated version.
